@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="title desc">
+  <title id="title">BrowserGym and AgentLab research workflow</title>
+  <desc id="desc">AgentLab experiment tools use a shared BrowserGym interface to run agents on distinct web benchmark families and collect results and traces.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+      .head { font-size: 22px; font-weight: 700; }
+      .label { font-size: 17px; font-weight: 700; }
+      .small { font-size: 14px; }
+      .box { stroke: #334155; stroke-width: 2; rx: 12; }
+      .arrow { stroke: #334155; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="960" height="470" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" class="head">A shared workflow for web-agent research</text>
+
+  <rect x="34" y="82" width="250" height="142" class="box" fill="#e8eefc"/>
+  <text x="159" y="116" text-anchor="middle" class="label">AgentLab</text>
+  <text x="159" y="147" text-anchor="middle" class="small">Build/configure agents</text>
+  <text x="159" y="171" text-anchor="middle" class="small">Run saved studies in parallel</text>
+  <text x="159" y="195" text-anchor="middle" class="small">Inspect prompts and traces</text>
+
+  <rect x="355" y="82" width="250" height="142" class="box" fill="#d9f0e5"/>
+  <text x="480" y="116" text-anchor="middle" class="label">BrowserGym</text>
+  <text x="480" y="147" text-anchor="middle" class="small">Shared task interface</text>
+  <text x="480" y="171" text-anchor="middle" class="small">Observations: page, goal, tabs</text>
+  <text x="480" y="195" text-anchor="middle" class="small">Actions: browser interaction</text>
+
+  <rect x="676" y="82" width="250" height="142" class="box" fill="#fff0d6"/>
+  <text x="801" y="116" text-anchor="middle" class="label">Benchmark tasks</text>
+  <text x="801" y="147" text-anchor="middle" class="small">MiniWoB · WebArena</text>
+  <text x="801" y="171" text-anchor="middle" class="small">WorkArena · WebLINX</text>
+  <text x="801" y="195" text-anchor="middle" class="small">VisualWebArena · AssistantBench</text>
+
+  <path d="M 284 153 H 348" class="arrow"/>
+  <path d="M 355 183 H 291" class="arrow"/>
+  <path d="M 605 153 H 669" class="arrow"/>
+  <path d="M 676 183 H 612" class="arrow"/>
+
+  <rect x="214" y="306" width="532" height="99" class="box" fill="#f1f5f9"/>
+  <text x="480" y="343" text-anchor="middle" class="label">Experiment outputs</text>
+  <text x="480" y="372" text-anchor="middle" class="small">Task-success results · run metadata · step-by-step traces</text>
+  <path d="M 480 224 V 298" class="arrow"/>
+  <text x="480" y="447" text-anchor="middle" class="small">A common interface enables reuse; benchmark tasks and evaluation rules remain distinct.</text>
+</svg>
