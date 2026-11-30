@@ -60,13 +60,13 @@ The evaluation covers list answers derived from Wikidata and Wikipedia categorie
 3. **Answer checks:** Ask the model to answer the planned questions. In the two-step variant, the answer prompt includes the questions but not the draft. In factored CoVe, each question gets a separate prompt, so neither the draft nor other answers can condition that answer. [S1]
 4. **Compare and revise:** Use the question-answer pairs to identify disagreements with the draft, then generate a revised response. Factor+revise makes the comparison explicit by checking each original fact against its verification answer before composing the final response. [S1]
 
-![Original summary diagram of CoVe's draft, question-planning, question-answering, and revision stages.](arxiv-2309.11495.svg)
-
-*Original summary based on [§3 and Figure 1, p. 2](https://arxiv.org/pdf/2309.11495v2#page=2): the model uses its draft to plan checks, answers questions without the draft in two-step and factored variants, then revises using the check results.*
-
 ## Worked Example
 
 **Paper example:** In Figure 3, the draft says the Mexican–American War ran from 1846 to 1848 and followed the U.S. annexation of Texas in 1845; it also says Texas had de facto seceded in the 1835 Texas Revolution. CoVe asks, among other questions, when Texas seceded from Mexico. The model answers 1836, which conflicts with the draft's 1835 claim. In the factor+revise example, the model marks that part inconsistent and the final response drops it while retaining the other claims. [S6]
+
+![Paper Figure 3: CoVe checks a Mexican–American War draft, flags the 1835 Texas secession date after answering 1836, and omits that detail from the final response.](arxiv-2309.11495.png)
+
+*Figure 3 (p. 13) shows the first two checks agreeing with the draft while the Texas secession date is marked inconsistent and left out of the final response. The paper's caption says: “For longform generation, the Chain-of-Verification (CoVe) Factor + Revise method is the most effective in our longform generation experiments. CoVe Factor + Revise has the model independently identify (cross-check) which facts are consistent with its executed verifications (indicated by tickmark and crosses in the figure). With this extra step we aim to disregard the inconsistent facts and use the consistent facts to regenerate the response.” [Source figure](https://arxiv.org/pdf/2309.11495v2#page=13).*
 
 This example shows how a disagreement can prompt a revision; it does not show that the answer was checked against a historical source. Both the verification answer and the revision come from the language model. A real user who needs reliable history would still need to consult an independent source. [S1] [S5] [S6]
 

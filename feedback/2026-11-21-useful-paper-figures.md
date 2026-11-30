@@ -1,5 +1,6 @@
 # Include useful figures in paper wiki entries
 
-- **Feedback:** Prefer cropping a clear, relevant overview figure from the paper and including its caption. If no suitable figure can be included, make an original overview diagram and verify every visual claim against the source. Keep at most three figures beside the wiki page.
+- **Feedback:** Prefer a relevant paper figure, including a worked example. Create an original diagram only when no relevant figure exists, or when the paper figure lacks necessary detail and the original can explain that detail better.
 - **Affected workflow:** The [ingest-paper skill](../.github/skills/ingest-paper/SKILL.md#ingest-a-selected-paper) defines selection, filenames, source attribution, and review.
-- **Expected improvement:** Readers can see how the authors present the setup or comparison. Original diagrams clarify the paper without introducing unsupported details or adding unnecessary images to the five-minute core.
+- **Expected improvement:** Readers get the authors' concrete visual explanations when sufficient, while original diagrams are used only when they can clarify an otherwise missing or inadequate explanation.
+- **Example:** The [Chain-of-Verification worked example](../wiki/papers/2023/arxiv-2309.11495.md#worked-example) uses the paper's detailed Figure 3.
