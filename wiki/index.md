@@ -17,3 +17,4 @@
 - [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](papers/2026/arxiv-2601.11868.md) — Tests whether agents can complete realistic command-line tasks by checking the final container state. · Cited by 739 (OpenAlex, 2026-11-30)
 - [Meta-Harness: End-to-End Optimization of Model Harnesses](papers/2026/arxiv-2603.28052.md) — Searches over model harness code using past evaluations and execution traces. · Cited by 465 (OpenAlex, 2026-11-30)
 - [Chain-of-Verification Reduces Hallucination in Large Language Models](papers/2023/arxiv-2309.11495.md) — Uses targeted self-check questions to reduce factual errors in generated answers. · Cited by 647 (OpenAlex, 2026-11-30)
+- [ATGen: Adversarial Reinforcement Learning for Test Case Generation](papers/2025/arxiv-2510.14635.md) — Trains a test generator against sampled buggy programs that evade its current tests. · Cited by 9 (OpenAlex, 2026-11-30)
