@@ -78,7 +78,7 @@ x-page:
   optional_headings: [Evidence, Technical Depth]
   allow_empty: [FAQ]
   why_guidance: >-
-    Use three short, labeled blocks: why the problem matters, what named prior work
+    Use three labeled blocks: why the problem matters, what named prior work
     did and what it missed, and what this paper does differently and why it addresses
     that gap. Cite the comparison; save finer details for Differentiators.
   when_guidance: >-
