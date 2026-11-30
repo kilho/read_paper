@@ -2,6 +2,7 @@
 
 - [TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second](papers/2023/arxiv-2207.01848.md) — Predicts classes for small numerical tables with a Transformer pretrained on synthetic datasets. · Cited by 1,419 (OpenAlex, 2026-11-30)
   - [Algorithm walkthrough](papers/2023/arxiv-2207.01848_algorithm.md)
+- [Fine-tuning Language Models for Factuality](papers/2023/arxiv-2311.08401.md) — Fine-tunes models to state fewer false facts in long answers by training on automatically ranked answer pairs, scored against Wikipedia or by the model's own confidence. · Cited by 316 (OpenAlex, 2026-11-30)
 - [Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents](papers/2026/arxiv-2611.14320.md) — Links agent lessons to past runs so agents can reassess their evidence before acting. · Cited by 0 (OpenAlex, 2026-11-30)
 - [You don’t need long context](papers/2026/arxiv-2611.05306.md) — Tests whether agents can keep working context short by compacting history and reading source files selectively. · Cited by 1 (OpenAlex, 2026-11-30)
 - [AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents](papers/2024/conference-acl-long-850.md) — Benchmarks agents that iteratively write code against simulated app APIs and checks task outcomes and side effects. · Cited by 679 (OpenAlex, 2026-11-30)
@@ -15,3 +16,4 @@
 - [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](papers/2024/arxiv-2310.06770.md) — Tests whether model-generated patches resolve real issues in Python repositories without breaking behavior covered by regression tests. · Cited by 2,803 (OpenAlex, 2026-11-30)
 - [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](papers/2026/arxiv-2601.11868.md) — Tests whether agents can complete realistic command-line tasks by checking the final container state. · Cited by 739 (OpenAlex, 2026-11-30)
 - [Meta-Harness: End-to-End Optimization of Model Harnesses](papers/2026/arxiv-2603.28052.md) — Searches over model harness code using past evaluations and execution traces. · Cited by 465 (OpenAlex, 2026-11-30)
+- [Chain-of-Verification Reduces Hallucination in Large Language Models](papers/2023/arxiv-2309.11495.md) — Uses targeted self-check questions to reduce factual errors in generated answers. · Cited by 647 (OpenAlex, 2026-11-30)
