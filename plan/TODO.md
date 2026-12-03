@@ -33,3 +33,11 @@
 - https://arxiv.org/pdf/2605.12978
 - https://arxiv.org/pdf/2505.16067
 - https://arxiv.org/abs/2604.27003
+- blog: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- blog: https://www.anthropic.com/research/components-of-agent-memory
+
+### evaluation, reward, verification
+- https://arxiv.org/pdf/2603.21362v1
+- https://arxiv.org/pdf/2610.28679
+- https://aclanthology.org/2026.emnlp-main.2192.pdf
+- https://arxiv.org/pdf/2606.19544v1
