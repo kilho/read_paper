@@ -1,6 +1,8 @@
 # TODO
 ## update skill
 ### quality
+- use latest model
+- use m365 harness before reading the paper
 - build background before reading the paper
 - fine-granual ingestion (depending on level of understanding)
 - how M365, copilot, codex, claude harness is implemented. (M365 is good for reading paper)
